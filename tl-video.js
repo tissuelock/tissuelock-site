@@ -37,6 +37,7 @@
       el = document.createElement('video');
       el.src = src;
       el.controls = true;
+      if (frame.getAttribute('data-video-poster')) el.poster = frame.getAttribute('data-video-poster');
       el.playsInline = true;
       el.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#071624;display:block';
     }

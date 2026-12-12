@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tissuelock.com/</loc><lastmod>2026-10-08</lastmod></url>
+  <url><loc>https://tissuelock.com/</loc></url>
+  <url><loc>https://tissuelock.com/technology</loc></url>
+  <url><loc>https://tissuelock.com/team</loc></url>
+  <url><loc>https://tissuelock.com/about</loc></url>
+  <url><loc>https://tissuelock.com/team/grihith-varaday</loc></url>
+  <url><loc>https://tissuelock.com/team/justin-sacks</loc></url>
+  <url><loc>https://tissuelock.com/team/matthew-wood</loc></url>
+  <url><loc>https://tissuelock.com/team/linda-elkins</loc></url>
+  <url><loc>https://tissuelock.com/team/xiaowei-li</loc></url>
 </urlset>

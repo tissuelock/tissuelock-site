@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tissuelock</title>
+<style>html,body{margin:0;background:#071624}</style>
+<!-- Any other address on tissuelock.com opens the site, which shows the right page or Home. -->
+<script>
+  var p = location.pathname.replace(/^\/+|\/+$/g, '');
+  location.replace('/?p=' + encodeURIComponent(p) + (location.search ? '&' + location.search.slice(1) : ''));
+</script>
+</head>
+<body></body>
+</html>
