@@ -133,6 +133,8 @@
   [data-member-role] { font-size: 12px; font-weight: 600; line-height: 1.4; letter-spacing: .14em; text-transform: uppercase; color: #7FC4E8; }
   [data-member-row] { display: grid; grid-template-columns: minmax(120px, 220px) minmax(0, 1fr); gap: clamp(16px,3vw,48px); padding: clamp(26px,3.6vw,46px) 0; border-bottom: 1px solid rgba(233,236,239,.14); }
   [data-member-label] { padding-top: 6px; font-size: 11px; font-weight: 600; line-height: 1.4; letter-spacing: .16em; text-transform: uppercase; color: #6E90AC; }
+  [data-tech-img] { width: 100%; max-width: none; }
+  @media (max-width: 681px) { [data-tech-img] { width: calc(100% + clamp(26px,4vw,70px)); } }
   [data-member-bio] { margin: 0; max-width: 760px; font-size: clamp(16px,1.35vw,21px); font-weight: 400; line-height: 1.62; color: #C3D2DE; text-wrap: pretty; white-space: pre-line; }
   [data-member-link] { align-self: start; justify-self: start; font-size: 15px; font-weight: 500; letter-spacing: -.01em; color: #7FC4E8; border-bottom: 1px solid rgba(127,196,232,.42); padding-bottom: 5px; transition: color .35s, border-color .35s; }
   [data-member-link]:hover { color: #FFFFFF; border-color: #FFFFFF; }
@@ -423,6 +425,7 @@
       <div data-reveal style="display:flex;flex-direction:column;gap:20px">
         <span data-edit="t93" style="font-size:clamp(16px,1.3vw,20px);font-weight:600;line-height:1.35;color:#1F5A86">Engineered to Reduce Dead Space</span>
         <span data-edit="t94" style="font-size:clamp(16px,1.5vw,22px);font-weight:400;line-height:1.55;color:#4E6274;max-width:440px;text-wrap:balance">Tissuelock solves for head‑to‑toe surgical closure</span>
+        <img data-tech-img src="assets/product/fiber-sem.jpg" width="1024" height="768" alt="Scanning electron microscope image of interwoven fibers" style="display:block;height:auto;margin-top:clamp(6px,1vw,16px)">
       </div>
       <div data-reveal style="grid-column:span 2;min-width:0;display:flex;flex-direction:column;gap:26px">
         <p data-edit="t95" style="margin:0;font-size:clamp(16px,1.5vw,24px);font-weight:400;line-height:1.5;color:#1B2F3E;text-wrap:pretty">Seroma, hematoma, and infection are common complications following large soft tissue surgery. Incisional and excisional wound failure further prolong recovery. Dead space is the underlying determinant, nine times out of ten.<br><br>Tissuelock is a first-in-class device designed to close dead space between internal tissue planes, improving surgical outcomes.</p>
