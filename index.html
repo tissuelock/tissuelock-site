@@ -822,6 +822,21 @@ class Component extends DCLogic {
     let t = titles[st.page] || titles.home;
     if (st.page === 'member' && this.tlMembers()[st.member]) t = this.tlMembers()[st.member][1] + ' | Tissuelock';
     if (document.title !== t) document.title = t;
+    // Search-result description for this page (keep in step with the files in /team).
+    const base = 'Tissuelock is an early-stage biotechnology company with an internal tissue plane product that reduces surgical dead space, minimizing the need for drains and sutures.';
+    const descs = {
+      team: 'Meet the Tissuelock founding team: leaders in biomaterials innovation and plastic surgery.',
+      grihith: 'Grihith Varaday, Chief Executive Officer of Tissuelock.',
+      justin: 'Justin Sacks, MD, MBA, FACS, Chief Medical Officer of Tissuelock.',
+      matthew: 'Matthew Wood, PhD, Chief Scientific Officer of Tissuelock.',
+      linda: 'Linda Elkins, MBA, MS, Chief Operating Officer of Tissuelock.',
+      xiaowei: 'Xiaowei Li, PhD, Head of Scientific Advisory at Tissuelock.'
+    };
+    const d = descs[st.page === 'member' ? st.member : st.page] || base;
+    [['meta[name="description"]', d], ['meta[property="og:description"]', d], ['meta[property="og:title"]', t]].forEach((m) => {
+      const el = document.querySelector(m[0]);
+      if (el) el.setAttribute('content', m[1]);
+    });
     const url = 'https://tissuelock.com' + this.tlPath(st.page, st.member);
     const c = document.querySelector('link[rel="canonical"]');
     if (c) c.setAttribute('href', url);
